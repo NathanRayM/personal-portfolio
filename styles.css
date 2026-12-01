@@ -326,9 +326,11 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 1.5rem;
+  flex-shrink: 0;
+  width: 8rem;
+  aspect-ratio: 1 / 1;
+  padding: 1rem;
   border-radius: 20%;
-  aspect-ratio: 1/1;
   gap: 0.5rem;
   background: var(--tech-icon-background);
   cursor: pointer;
