@@ -1,0 +1,28 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  width="64"
+  height="64"
+>
+
+  <!-- Background -->
+  <rect
+    width="64"
+    height="64"
+    rx="10"
+    fill="#030d20"
+  />
+
+  <!-- White N -->
+  <path
+    d="M12 50 L19 14 H27 L43 37 L48 14 H56 L49 50 H41 L25 27 L20 50 Z"
+    fill="#ffffff"
+  />
+
+  <!-- Blue accent -->
+  <path
+    d="M43 50 L54 39 L54 50 Z"
+    fill="#19bff5"
+  />
+
+</svg>
